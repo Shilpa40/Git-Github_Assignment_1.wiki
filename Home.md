@@ -34,6 +34,8 @@ git remote add origin https://github.com/Shilpa40/Git-Github_Assignment_1.git
 git push -u origin main    # or master branch as appropriate
 ```
 
+***
+
 ### Why this Assignment Matters
 * Demonstrates core Git commands — git init, add, commit, branch, merge, push.
 * Reinforces GitHub workflow — cloning, remote linking, pushing, and optionally pull requests.
